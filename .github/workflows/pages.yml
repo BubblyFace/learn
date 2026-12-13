@@ -1,20 +1,41 @@
-name: Import notebook sources
-on: push
+name: Publish notes
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
-  import:
-    if: github.ref == 'refs/heads/main' && github.repository == 'BubblyFace/learn'
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
-      - name: Verify and unpack the initial upload
-        run: |
-          echo '5f5627e834036e8529768c0885d9f9d4398cab30324559d9d1e999e4654e51f5  learn-source.zip' | sha256sum -c -
-          unzip -q learn-source.zip
-          git add .gitignore README.md package.json agent-memory investment-notes llm-evaluation site
-          git rm learn-source.zip
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Import the Markdown notebook, experiments and static site builder'
-          git push origin HEAD:main
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
