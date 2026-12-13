@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290">
+<defs>
+<pattern id="shade" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(42)"><path d="M0 0v5" stroke="#29241e" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#37332e"/></pattern>
+<path id="star" d="M0-14Q1-1 10 0 1 1 0 14-1 1-10 0-1-1 0-14Z"/>
+</defs>
+<g stroke="#272522" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" fill="none">
+<path d="M47 213 251 263l182-65-201-45Z" fill="url(#shade)" stroke="none"/>
+<path d="M56 97C-10 49 77 20 91 52c16 37-71 13-10-11q28-12 52-9M389 216c39 27 96 1 89-19-5-14-30 1-11 11 19 9 48-7 54-39" stroke-width="1.6" stroke-dasharray="4 6"/>
+<path d="m116 27 54-15-22 36-7-15-25-6Z" fill="#fffefa"/><path d="m141 33 29-21-36 20-2 14 11-9" stroke-width="1.6"/><path d="m141 33-9 13 11-9" fill="#292622"/>
+<use href="#star" transform="translate(329 40)" fill="#fc8035"/><use href="#star" transform="translate(498 120) scale(.68)" fill="#262522"/>
+<use href="#star" transform="translate(25 149) scale(.9)" fill="#ff8030"/>
+<path d="M357 60v13m-6-7h12M186 54v12m-6-6h12m63-22 2-8m9 12 6-7M51 168l-8 5M493 83l6-5m-5 14 11-2" stroke-width="2.1"/>
+<!-- Enamel coffee cup -->
+<ellipse cx="414" cy="162" rx="65" ry="14" stroke="none" fill="url(#dots)"/>
+<path d="M447 85c50-22 46 56-1 51l2-10c30 2 39-47 1-30z" fill="#ff8338"/>
+<path d="M363 77l7 68c1 23 76 24 78 0l7-68" fill="#ff8338"/>
+<path d="M365 82q43 18 89-1l-7 63c-2 19-72 26-76 0l-2-15q12 24 51 18 17-2 20-18l6-40" stroke="none" fill="url(#shade)"/>
+<ellipse cx="409" cy="77" rx="46" ry="14" fill="#fffaf1"/>
+<path d="M369 83c8-16 73-15 80 0-19 10-61 11-80 0Z" fill="#272522" stroke-width="1.2"/>
+<path d="M378 94l2 14m2 6 .5 3" stroke="#fff" stroke-width="3"/>
+<path d="M402 116q1 8 13 6M397 111v-3m21 5v-3M397 60c13-17-17-19 0-40m15 36c11-10-14-17 2-34m12 37c11-8-6-15 3-23" stroke-width="2.3"/>
+<!-- Book cover, page edges and spine -->
+<path d="M51 193 124 86l151 44 74-35 74 90-171 65q-12 15-31 1L51 211q-7-3 0-18Z" fill="#282724"/>
+<path d="M49 200 126 91l129 39 96-31 70 82-171 64q-16 13-30 0Z" fill="#ff873a"/>
+<path d="M54 197 121 89l121 48 106-39 67 80-168 63q-14 13-26 1Z" fill="#fff9ec"/>
+<path d="M59 192q80 10 169 45m-155-39 123 31m-99-19 77 18m69 9 163-61m-139 56 60-23m14-5 61-23" stroke-width="1.3"/>
+<path d="M61 187 116 81q82-4 134 48 39-31 93-42l64 87q-90 23-169 65-99-49-177-52Z" fill="#fff7ea"/>
+<path d="M67 183 120 73q76 1 129 51 35-41 87-42l65 87q-88 19-164 68-74-48-170-54Z" fill="#fffcf5"/>
+<path d="M77 178 124 66q79 3 125 56 37-39 83-49l62 91q-76 16-157 73-66-51-160-59Z" fill="#fffdf7"/>
+<path d="M249 122q-11 40-12 115l22-106-6-12" fill="url(#shade)" stroke-width="1.3"/>
+<path d="M221 114q-33-26-83-30m78 35q-38-26-81-29m77 34q-42-23-70-25m57 27q-30-16-54-18M121 139q56 8 90 34m-94-27q44 6 72 25m-76-17q49 7 94 37m-94-29q52 8 81 30M279 121q20-18 46-24m-47 31q26-20 52-24m-53 31q22-16 44-20m-47 63q44-26 90-36m-86 42q50-27 88-35m-87 42q35-20 62-27" stroke-width="1.45"/>
+<path d="m152 126 27 9 26 18m-43-26-6 13m26-7-7 16m12-7 13-2m-7 12 12-12" stroke-width="1.7"/>
+<path d="m314 143 9-13 11 2 11-17m-9 2 9-2 1 9" stroke="#fa7428" stroke-width="3"/>
+<path d="m288 211 20-10 12 38-15-4-7 13Z" fill="#ff8034"/>
+<path d="M94 89 82 77m9 25-16-2m27-19-3-11" stroke="#ff782c" stroke-width="4"/>
+<!-- Pencil -->
+<g transform="translate(363 250) rotate(-19)">
+<path d="M0 8 26 0h119q9 8 0 16H26Z" fill="#ff8b3b"/>
+<path d="M0 8 26 0l6 4-5 4 5 5-6 3Z" fill="#fff4dc"/><path d="m0 8 11-3v6Z" fill="#292524"/>
+<path d="M31 4h94m-94 9h99" stroke-width="1.2"/><path d="M125 0h11v16h-11z" fill="#fff"/><path d="M130 2v12M8 21h123" stroke-width="1.5"/></g>
+</g></svg>
